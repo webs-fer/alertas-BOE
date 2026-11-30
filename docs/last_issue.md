@@ -1,6 +1,6 @@
 # Nuevas alertas BOE detectadas
 
-Total alertas prioritarias/secundarias: **6**
+Total alertas prioritarias/secundarias: **4**
 
 Filtro aplicado:
 
@@ -8,24 +8,6 @@ Filtro aplicado:
 - Administrativo C1: prioridad secundaria.
 - Auxiliar administrativo C2: oculto por defecto.
 - Policía, bomberos, peones, letrados, FHN y ruido similar: descartado.
-
-## Resolución de 12 de noviembre de 2026, la Subsecretaría, por la que se resuelve concurso específico, convocado por Resolución de 2 de marzo de 2026.
-
-- **Fecha:** 2026-11-18
-- **Perfil detectado:** informatica_tic
-- **Prioridad:** 1
-- **Motivo:** Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.
-- **BOE:** https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24127
-- **PDF:** https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24127.pdf
-
-## Resolución de 12 de noviembre de 2026, de la Subsecretaría, por la que se resuelve el concurso general, convocado por Resolución de 2 de marzo de 2026.
-
-- **Fecha:** 2026-11-18
-- **Perfil detectado:** informatica_tic
-- **Prioridad:** 1
-- **Motivo:** Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.
-- **BOE:** https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24128
-- **PDF:** https://www.boe.es/boe/dias/2026/11/18/pdfs/BOE-A-2026-24128.pdf
 
 ## Resolución de 17 de noviembre de 2026, de la Secretaría de Estado de Función Pública, por la que se nombra personal funcionario de carrera, para el cambio de régimen jurídico del personal laboral fijo incluido en el Anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado, en la Escala de Gestión de Organismos Autónomos.
 
