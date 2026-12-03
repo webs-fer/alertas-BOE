@@ -2,20 +2,20 @@
   "metadata": {
     "generatedBy": "scripts/scan_boe.py",
     "versionFiltro": "v5-perfil-informatica-prioritario",
-    "lastRun": "2026-12-02T04:53:45+00:00",
+    "lastRun": "2026-12-03T09:24:36+00:00",
     "rangoUltimaRevision": {
-      "desde": "2026-11-22",
-      "hasta": "2026-12-02"
+      "desde": "2026-11-23",
+      "hasta": "2026-12-03"
     },
     "provinciasVigiladas": [
       "Albacete"
     ],
     "fuente": "BOE - sumario diario + documento HTML",
-    "totalAlertasDetectadasTerritorialmente": 15,
-    "totalVisiblesParaUsuario": 4,
-    "totalPrioritarias": 4,
+    "totalAlertasDetectadasTerritorialmente": 19,
+    "totalVisiblesParaUsuario": 6,
+    "totalPrioritarias": 6,
     "totalSecundarias": 0,
-    "totalDescartadas": 11,
+    "totalDescartadas": 13,
     "errores": [],
     "configResumen": {
       "priorizar_informatica": true,
@@ -220,6 +220,133 @@
       "nivelesDetectados": [],
       "prioridad": 1,
       "fingerprint": "|real decreto 1069/2026, de 26 de noviembre, por el que se aprueba el reglamento de los museos de titularidad estatal y d|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25339",
+      "boeId": "BOE-A-2026-25339",
+      "fechaPublicacion": "2026-12-02",
+      "titulo": "Resolución de 26 de noviembre de 2026, del Departamento de Gestión Tributaria de la Agencia Estatal de Administración Tributaria, por la que se publica la revocación de números de identificación fiscal.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25339",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25339.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25339",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/02/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261202",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25339",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatica",
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "abogada",
+        "abogado",
+        "arquitecto",
+        "maestro",
+        "medica",
+        "medico"
+      ],
+      "contextosInformatica": [
+        "/10/2026 registro mercantil de barcelona. b87687703 halliwell educacion y formacion, s.l. 07/08/2026 registro mercantil de madrid. b87687711 bludguer informatica, s.l. 12/08/2026 registro mercantil de madrid. b72688187 rd8 one,s.l. 13/10/2026 registro mercantil de barcelona. b06688477 panes corner, sl. 02/10/2",
+        "2026 registro mercantil de la rioja. b76524800 adc online slu en constitucion. 26/08/2026 registro mercantil de tenerife. b06526594 indiges servicios informaticos, sl. 02/10/2026 registro mercantil de badajoz. b76526763 pasteleria mi abuelo jose sl en constitucion. 05/08/2026 registro mercantil de hierro. b265"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|resolucion de 26 de noviembre de 2026, del departamento de gestion tributaria de la agencia estatal de administracion tr|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25458",
+      "boeId": "BOE-A-2026-25458",
+      "fechaPublicacion": "2026-12-03",
+      "titulo": "Real Decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de población resultantes de la revisión del Padrón municipal referidas al 1 de enero de 2026.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25458.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25458",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/03/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [],
+      "contextosInformatica": [
+        "l decreto 1690/1986, de 11 de julio, establecen que los ayuntamientos deben remitir al instituto nacional de estadistica, en adelante ine, por medios informaticos o telematicos, las variaciones mensuales que se vayan produciendo en los datos de sus padrones municipales. el ine, en cumplimiento de las competenc"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|real decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de poblacion resultantes de la re|informatica_tic|sin_clasificar",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     },
@@ -727,6 +854,65 @@
       "duplicadoDe": ""
     },
     {
+      "id": "BOE-A-2026-25431",
+      "boeId": "BOE-A-2026-25431",
+      "fechaPublicacion": "2026-12-03",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Hellín (Albacete), referente a la convocatoria para proveer una plaza.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25431",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25431.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25431",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/03/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "fuente": "BOE",
+      "categoria": "oposiciones",
+      "tipo": "oposicion",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "Ayuntamiento de Hellín",
+      "precision": "alta",
+      "plazoInscripcion": "plazo de presentacion de solicitudes sera de veinte dias habiles a contar desde el siguiente al de la publicacion de esta resolucion en el boletin oficial del estado",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25431",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Provincia de interés detectada, pero no se ha identificado plaza de informática/TIC ni Administrativo C1.",
+      "tags": [
+        "Albacete",
+        "Ayuntamiento de Hellín",
+        "oposicion",
+        "oposiciones",
+        "sin_perfil_claro"
+      ],
+      "plazasExtraidas": [
+        "una plaza de tecnico/a gestion, perteneciente a la escala de administracion general, subescala gestion, por el sistema de oposicion, en turno libre",
+        "convocatoria para proveer una plaza",
+        "plaza de tecnico/a gestion, perteneciente a la escala de administracion general, subescala gestion, por el sistema de oposicion, en turno libre"
+      ],
+      "perfilReal": "sin_perfil_claro",
+      "relevanciaUsuario": "baja",
+      "prioridadUsuario": 6,
+      "descartadaParaUsuario": true,
+      "visibleParaUsuario": false,
+      "motivoRelevanciaUsuario": "Provincia de interés detectada, pero no se ha identificado plaza de informática/TIC ni Administrativo C1.",
+      "matchesInformatica": [],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [],
+      "contextosInformatica": [],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 6,
+      "fingerprint": "ayuntamiento de hellin|una plaza de tecnico/a gestion, perteneciente a la escala de administracion general, subescala gestion, por el sistema de oposicion, en turno libre convocatoria para proveer una plaza|sin_perfil_claro|oposicion",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
       "id": "BOE-A-2026-24636",
       "boeId": "BOE-A-2026-24636",
       "fechaPublicacion": "2026-11-24",
@@ -920,6 +1106,64 @@
       "nivelesDetectados": [],
       "prioridad": 9,
       "fingerprint": "|un puesto de trabajo en la misma localidad un puesto de trabajo en el concurso habra de alcanzarse una valoracion minima de 25 puntos en la primera fase y de 8 puntos en la segunda|libre_designacion_no_prioritaria|libre_designacion",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25376",
+      "boeId": "BOE-A-2026-25376",
+      "fechaPublicacion": "2026-12-03",
+      "titulo": "Resolución de 20 de noviembre de 2026, de la Dirección General de la Función Pública, por la que se publica la adjudicación de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25376",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25376.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25376",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/03/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "fuente": "BOE",
+      "categoria": "movilidad",
+      "tipo": "libre_designacion",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "Diputación Provincial de Albacete reservado al personal funcionario de Administración Local con habilitación de carácter nacional",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25376",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
+      "tags": [
+        "Albacete",
+        "Diputación Provincial de Albacete reservado al personal funcionario de Administración Local con habilitación de carácter nacional",
+        "libre_designacion",
+        "movilidad",
+        "otro_no_interesante"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "otro_no_interesante",
+      "relevanciaUsuario": "descartar",
+      "prioridadUsuario": 9,
+      "descartadaParaUsuario": true,
+      "visibleParaUsuario": false,
+      "motivoRelevanciaUsuario": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
+      "matchesInformatica": [],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "funcionario de administracion local con habilitacion de caracter nacional",
+        "habilitacion de caracter nacional"
+      ],
+      "contextosInformatica": [],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 9,
+      "fingerprint": "diputacion provincial de albacete reservado al personal funcionario de administracion local con habilitacion de caracter nacional|resolucion de 20 de noviembre de 2026, de la direccion general de la funcion publica, por la que se publica la adjudicac|otro_no_interesante|libre_designacion",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     }
@@ -1119,6 +1363,133 @@
       "nivelesDetectados": [],
       "prioridad": 1,
       "fingerprint": "|real decreto 1069/2026, de 26 de noviembre, por el que se aprueba el reglamento de los museos de titularidad estatal y d|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25339",
+      "boeId": "BOE-A-2026-25339",
+      "fechaPublicacion": "2026-12-02",
+      "titulo": "Resolución de 26 de noviembre de 2026, del Departamento de Gestión Tributaria de la Agencia Estatal de Administración Tributaria, por la que se publica la revocación de números de identificación fiscal.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25339",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25339.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25339",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/02/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261202",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25339",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatica",
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "abogada",
+        "abogado",
+        "arquitecto",
+        "maestro",
+        "medica",
+        "medico"
+      ],
+      "contextosInformatica": [
+        "/10/2026 registro mercantil de barcelona. b87687703 halliwell educacion y formacion, s.l. 07/08/2026 registro mercantil de madrid. b87687711 bludguer informatica, s.l. 12/08/2026 registro mercantil de madrid. b72688187 rd8 one,s.l. 13/10/2026 registro mercantil de barcelona. b06688477 panes corner, sl. 02/10/2",
+        "2026 registro mercantil de la rioja. b76524800 adc online slu en constitucion. 26/08/2026 registro mercantil de tenerife. b06526594 indiges servicios informaticos, sl. 02/10/2026 registro mercantil de badajoz. b76526763 pasteleria mi abuelo jose sl en constitucion. 05/08/2026 registro mercantil de hierro. b265"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|resolucion de 26 de noviembre de 2026, del departamento de gestion tributaria de la agencia estatal de administracion tr|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25458",
+      "boeId": "BOE-A-2026-25458",
+      "fechaPublicacion": "2026-12-03",
+      "titulo": "Real Decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de población resultantes de la revisión del Padrón municipal referidas al 1 de enero de 2026.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25458.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25458",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/03/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [],
+      "contextosInformatica": [
+        "l decreto 1690/1986, de 11 de julio, establecen que los ayuntamientos deben remitir al instituto nacional de estadistica, en adelante ine, por medios informaticos o telematicos, las variaciones mensuales que se vayan produciendo en los datos de sus padrones municipales. el ine, en cumplimiento de las competenc"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|real decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de poblacion resultantes de la re|informatica_tic|sin_clasificar",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     },
@@ -1381,6 +1752,133 @@
       "nivelesDetectados": [],
       "prioridad": 1,
       "fingerprint": "|real decreto 1069/2026, de 26 de noviembre, por el que se aprueba el reglamento de los museos de titularidad estatal y d|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25339",
+      "boeId": "BOE-A-2026-25339",
+      "fechaPublicacion": "2026-12-02",
+      "titulo": "Resolución de 26 de noviembre de 2026, del Departamento de Gestión Tributaria de la Agencia Estatal de Administración Tributaria, por la que se publica la revocación de números de identificación fiscal.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25339",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/02/pdfs/BOE-A-2026-25339.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25339",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/02/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261202",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25339",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatica",
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "abogada",
+        "abogado",
+        "arquitecto",
+        "maestro",
+        "medica",
+        "medico"
+      ],
+      "contextosInformatica": [
+        "/10/2026 registro mercantil de barcelona. b87687703 halliwell educacion y formacion, s.l. 07/08/2026 registro mercantil de madrid. b87687711 bludguer informatica, s.l. 12/08/2026 registro mercantil de madrid. b72688187 rd8 one,s.l. 13/10/2026 registro mercantil de barcelona. b06688477 panes corner, sl. 02/10/2",
+        "2026 registro mercantil de la rioja. b76524800 adc online slu en constitucion. 26/08/2026 registro mercantil de tenerife. b06526594 indiges servicios informaticos, sl. 02/10/2026 registro mercantil de badajoz. b76526763 pasteleria mi abuelo jose sl en constitucion. 05/08/2026 registro mercantil de hierro. b265"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|resolucion de 26 de noviembre de 2026, del departamento de gestion tributaria de la agencia estatal de administracion tr|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25458",
+      "boeId": "BOE-A-2026-25458",
+      "fechaPublicacion": "2026-12-03",
+      "titulo": "Real Decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de población resultantes de la revisión del Padrón municipal referidas al 1 de enero de 2026.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25458.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25458",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/03/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25458",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [],
+      "contextosInformatica": [
+        "l decreto 1690/1986, de 11 de julio, establecen que los ayuntamientos deben remitir al instituto nacional de estadistica, en adelante ine, por medios informaticos o telematicos, las variaciones mensuales que se vayan produciendo en los datos de sus padrones municipales. el ine, en cumplimiento de las competenc"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|real decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de poblacion resultantes de la re|informatica_tic|sin_clasificar",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     },
@@ -1885,6 +2383,65 @@
       "duplicadoDe": ""
     },
     {
+      "id": "BOE-A-2026-25431",
+      "boeId": "BOE-A-2026-25431",
+      "fechaPublicacion": "2026-12-03",
+      "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Hellín (Albacete), referente a la convocatoria para proveer una plaza.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25431",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25431.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25431",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/03/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "fuente": "BOE",
+      "categoria": "oposiciones",
+      "tipo": "oposicion",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "Ayuntamiento de Hellín",
+      "precision": "alta",
+      "plazoInscripcion": "plazo de presentacion de solicitudes sera de veinte dias habiles a contar desde el siguiente al de la publicacion de esta resolucion en el boletin oficial del estado",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25431",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Provincia de interés detectada, pero no se ha identificado plaza de informática/TIC ni Administrativo C1.",
+      "tags": [
+        "Albacete",
+        "Ayuntamiento de Hellín",
+        "oposicion",
+        "oposiciones",
+        "sin_perfil_claro"
+      ],
+      "plazasExtraidas": [
+        "una plaza de tecnico/a gestion, perteneciente a la escala de administracion general, subescala gestion, por el sistema de oposicion, en turno libre",
+        "convocatoria para proveer una plaza",
+        "plaza de tecnico/a gestion, perteneciente a la escala de administracion general, subescala gestion, por el sistema de oposicion, en turno libre"
+      ],
+      "perfilReal": "sin_perfil_claro",
+      "relevanciaUsuario": "baja",
+      "prioridadUsuario": 6,
+      "descartadaParaUsuario": true,
+      "visibleParaUsuario": false,
+      "motivoRelevanciaUsuario": "Provincia de interés detectada, pero no se ha identificado plaza de informática/TIC ni Administrativo C1.",
+      "matchesInformatica": [],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [],
+      "contextosInformatica": [],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 6,
+      "fingerprint": "ayuntamiento de hellin|una plaza de tecnico/a gestion, perteneciente a la escala de administracion general, subescala gestion, por el sistema de oposicion, en turno libre convocatoria para proveer una plaza|sin_perfil_claro|oposicion",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
       "id": "BOE-A-2026-24636",
       "boeId": "BOE-A-2026-24636",
       "fechaPublicacion": "2026-11-24",
@@ -2078,6 +2635,64 @@
       "nivelesDetectados": [],
       "prioridad": 9,
       "fingerprint": "|un puesto de trabajo en la misma localidad un puesto de trabajo en el concurso habra de alcanzarse una valoracion minima de 25 puntos en la primera fase y de 8 puntos en la segunda|libre_designacion_no_prioritaria|libre_designacion",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25376",
+      "boeId": "BOE-A-2026-25376",
+      "fechaPublicacion": "2026-12-03",
+      "titulo": "Resolución de 20 de noviembre de 2026, de la Dirección General de la Función Pública, por la que se publica la adjudicación de puesto de trabajo reservado al personal funcionario de administración local con habilitación de carácter nacional, por el sistema de libre designación.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25376",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/03/pdfs/BOE-A-2026-25376.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25376",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/03/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261203",
+      "fuente": "BOE",
+      "categoria": "movilidad",
+      "tipo": "libre_designacion",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "Diputación Provincial de Albacete reservado al personal funcionario de Administración Local con habilitación de carácter nacional",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25376",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
+      "tags": [
+        "Albacete",
+        "Diputación Provincial de Albacete reservado al personal funcionario de Administración Local con habilitación de carácter nacional",
+        "libre_designacion",
+        "movilidad",
+        "otro_no_interesante"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "otro_no_interesante",
+      "relevanciaUsuario": "descartar",
+      "prioridadUsuario": 9,
+      "descartadaParaUsuario": true,
+      "visibleParaUsuario": false,
+      "motivoRelevanciaUsuario": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
+      "matchesInformatica": [],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "funcionario de administracion local con habilitacion de caracter nacional",
+        "habilitacion de caracter nacional"
+      ],
+      "contextosInformatica": [],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 9,
+      "fingerprint": "diputacion provincial de albacete reservado al personal funcionario de administracion local con habilitacion de caracter nacional|resolucion de 20 de noviembre de 2026, de la direccion general de la funcion publica, por la que se publica la adjudicac|otro_no_interesante|libre_designacion",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     }
