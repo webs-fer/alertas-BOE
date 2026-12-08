@@ -2,18 +2,18 @@
   "metadata": {
     "generatedBy": "scripts/scan_boe.py",
     "versionFiltro": "v5-perfil-informatica-prioritario",
-    "lastRun": "2026-12-07T21:02:07+00:00",
+    "lastRun": "2026-12-08T19:46:08+00:00",
     "rangoUltimaRevision": {
-      "desde": "2026-11-27",
-      "hasta": "2026-12-07"
+      "desde": "2026-11-28",
+      "hasta": "2026-12-08"
     },
     "provinciasVigiladas": [
       "Albacete"
     ],
     "fuente": "BOE - sumario diario + documento HTML",
-    "totalAlertasDetectadasTerritorialmente": 13,
-    "totalVisiblesParaUsuario": 3,
-    "totalPrioritarias": 3,
+    "totalAlertasDetectadasTerritorialmente": 12,
+    "totalVisiblesParaUsuario": 2,
+    "totalPrioritarias": 2,
     "totalSecundarias": 0,
     "totalDescartadas": 10,
     "errores": [],
@@ -26,67 +26,6 @@
     }
   },
   "alertasPrioritarias": [
-    {
-      "id": "BOE-A-2026-24932",
-      "boeId": "BOE-A-2026-24932",
-      "fechaPublicacion": "2026-11-27",
-      "titulo": "Real Decreto 1069/2026, de 26 de noviembre, por el que se aprueba el Reglamento de los Museos de titularidad estatal y del Sistema Español de Museos. Ver texto consolidado",
-      "departamento": "",
-      "seccion": "",
-      "epigrafe": "",
-      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24932",
-      "enlacePdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24932.pdf",
-      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24932",
-      "enlaceSumario": "https://www.boe.es/boe/dias/2026/11/27/",
-      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261127",
-      "fuente": "BOE",
-      "categoria": "otros",
-      "tipo": "sin_clasificar",
-      "perfiles": [],
-      "provinciasDetectadas": [
-        "Albacete"
-      ],
-      "provinciasConfirmadasDocumento": [
-        "Albacete"
-      ],
-      "entidadDetectada": "",
-      "precision": "alta",
-      "plazoInscripcion": "",
-      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24932",
-      "enlaceInscripcionTipo": "BOE / bases",
-      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
-      "tags": [
-        "Albacete",
-        "informatica",
-        "informatica_tic",
-        "otros",
-        "sin_clasificar"
-      ],
-      "plazasExtraidas": [],
-      "perfilReal": "informatica_tic",
-      "relevanciaUsuario": "muy_alta",
-      "prioridadUsuario": 1,
-      "descartadaParaUsuario": false,
-      "visibleParaUsuario": true,
-      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
-      "matchesInformatica": [
-        "informatica",
-        "informatico"
-      ],
-      "matchesAdministrativo": [],
-      "matchesAuxiliarAdministrativo": [],
-      "matchesDescarte": [],
-      "contextosInformatica": [
-        "uraleza. articulo 40. sistematizacion de datos. 1. el ministerio de cultura pondra a disposicion de los museos de titularidad estatal una herramienta informatica o el modelo de interoperabilidad que permita el registro y el catalogo de los bienes culturales adscritos a las colecciones estables de los centros,",
-        "intrusion y demas medidas dirigidas a la proteccion de personas, bienes e instalaciones. 3.o la gestion y el mantenimiento de los sistemas y equipos informaticos y otros soportes tecnologicos, garantizando su correcto funcionamiento, actualizacion, seguridad e interoperabilidad. 4.o velar por la accesibilidad"
-      ],
-      "gruposDetectados": [],
-      "nivelesDetectados": [],
-      "prioridad": 1,
-      "fingerprint": "|real decreto 1069/2026, de 26 de noviembre, por el que se aprueba el reglamento de los museos de titularidad estatal y d|informatica_tic|sin_clasificar",
-      "posibleDuplicado": false,
-      "duplicadoDe": ""
-    },
     {
       "id": "BOE-A-2026-25339",
       "boeId": "BOE-A-2026-25339",
@@ -812,67 +751,6 @@
   ],
   "alertas": [
     {
-      "id": "BOE-A-2026-24932",
-      "boeId": "BOE-A-2026-24932",
-      "fechaPublicacion": "2026-11-27",
-      "titulo": "Real Decreto 1069/2026, de 26 de noviembre, por el que se aprueba el Reglamento de los Museos de titularidad estatal y del Sistema Español de Museos. Ver texto consolidado",
-      "departamento": "",
-      "seccion": "",
-      "epigrafe": "",
-      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24932",
-      "enlacePdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24932.pdf",
-      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24932",
-      "enlaceSumario": "https://www.boe.es/boe/dias/2026/11/27/",
-      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261127",
-      "fuente": "BOE",
-      "categoria": "otros",
-      "tipo": "sin_clasificar",
-      "perfiles": [],
-      "provinciasDetectadas": [
-        "Albacete"
-      ],
-      "provinciasConfirmadasDocumento": [
-        "Albacete"
-      ],
-      "entidadDetectada": "",
-      "precision": "alta",
-      "plazoInscripcion": "",
-      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24932",
-      "enlaceInscripcionTipo": "BOE / bases",
-      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
-      "tags": [
-        "Albacete",
-        "informatica",
-        "informatica_tic",
-        "otros",
-        "sin_clasificar"
-      ],
-      "plazasExtraidas": [],
-      "perfilReal": "informatica_tic",
-      "relevanciaUsuario": "muy_alta",
-      "prioridadUsuario": 1,
-      "descartadaParaUsuario": false,
-      "visibleParaUsuario": true,
-      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
-      "matchesInformatica": [
-        "informatica",
-        "informatico"
-      ],
-      "matchesAdministrativo": [],
-      "matchesAuxiliarAdministrativo": [],
-      "matchesDescarte": [],
-      "contextosInformatica": [
-        "uraleza. articulo 40. sistematizacion de datos. 1. el ministerio de cultura pondra a disposicion de los museos de titularidad estatal una herramienta informatica o el modelo de interoperabilidad que permita el registro y el catalogo de los bienes culturales adscritos a las colecciones estables de los centros,",
-        "intrusion y demas medidas dirigidas a la proteccion de personas, bienes e instalaciones. 3.o la gestion y el mantenimiento de los sistemas y equipos informaticos y otros soportes tecnologicos, garantizando su correcto funcionamiento, actualizacion, seguridad e interoperabilidad. 4.o velar por la accesibilidad"
-      ],
-      "gruposDetectados": [],
-      "nivelesDetectados": [],
-      "prioridad": 1,
-      "fingerprint": "|real decreto 1069/2026, de 26 de noviembre, por el que se aprueba el reglamento de los museos de titularidad estatal y d|informatica_tic|sin_clasificar",
-      "posibleDuplicado": false,
-      "duplicadoDe": ""
-    },
-    {
       "id": "BOE-A-2026-25339",
       "boeId": "BOE-A-2026-25339",
       "fechaPublicacion": "2026-12-02",
@@ -1001,67 +879,6 @@
     }
   ],
   "todasLasAlertas": [
-    {
-      "id": "BOE-A-2026-24932",
-      "boeId": "BOE-A-2026-24932",
-      "fechaPublicacion": "2026-11-27",
-      "titulo": "Real Decreto 1069/2026, de 26 de noviembre, por el que se aprueba el Reglamento de los Museos de titularidad estatal y del Sistema Español de Museos. Ver texto consolidado",
-      "departamento": "",
-      "seccion": "",
-      "epigrafe": "",
-      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24932",
-      "enlacePdf": "https://www.boe.es/boe/dias/2026/11/27/pdfs/BOE-A-2026-24932.pdf",
-      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-24932",
-      "enlaceSumario": "https://www.boe.es/boe/dias/2026/11/27/",
-      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261127",
-      "fuente": "BOE",
-      "categoria": "otros",
-      "tipo": "sin_clasificar",
-      "perfiles": [],
-      "provinciasDetectadas": [
-        "Albacete"
-      ],
-      "provinciasConfirmadasDocumento": [
-        "Albacete"
-      ],
-      "entidadDetectada": "",
-      "precision": "alta",
-      "plazoInscripcion": "",
-      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24932",
-      "enlaceInscripcionTipo": "BOE / bases",
-      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
-      "tags": [
-        "Albacete",
-        "informatica",
-        "informatica_tic",
-        "otros",
-        "sin_clasificar"
-      ],
-      "plazasExtraidas": [],
-      "perfilReal": "informatica_tic",
-      "relevanciaUsuario": "muy_alta",
-      "prioridadUsuario": 1,
-      "descartadaParaUsuario": false,
-      "visibleParaUsuario": true,
-      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
-      "matchesInformatica": [
-        "informatica",
-        "informatico"
-      ],
-      "matchesAdministrativo": [],
-      "matchesAuxiliarAdministrativo": [],
-      "matchesDescarte": [],
-      "contextosInformatica": [
-        "uraleza. articulo 40. sistematizacion de datos. 1. el ministerio de cultura pondra a disposicion de los museos de titularidad estatal una herramienta informatica o el modelo de interoperabilidad que permita el registro y el catalogo de los bienes culturales adscritos a las colecciones estables de los centros,",
-        "intrusion y demas medidas dirigidas a la proteccion de personas, bienes e instalaciones. 3.o la gestion y el mantenimiento de los sistemas y equipos informaticos y otros soportes tecnologicos, garantizando su correcto funcionamiento, actualizacion, seguridad e interoperabilidad. 4.o velar por la accesibilidad"
-      ],
-      "gruposDetectados": [],
-      "nivelesDetectados": [],
-      "prioridad": 1,
-      "fingerprint": "|real decreto 1069/2026, de 26 de noviembre, por el que se aprueba el reglamento de los museos de titularidad estatal y d|informatica_tic|sin_clasificar",
-      "posibleDuplicado": false,
-      "duplicadoDe": ""
-    },
     {
       "id": "BOE-A-2026-25339",
       "boeId": "BOE-A-2026-25339",
