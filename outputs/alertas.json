@@ -2,18 +2,18 @@
   "metadata": {
     "generatedBy": "scripts/scan_boe.py",
     "versionFiltro": "v5-perfil-informatica-prioritario",
-    "lastRun": "2026-12-08T19:46:08+00:00",
+    "lastRun": "2026-12-09T22:45:08+00:00",
     "rangoUltimaRevision": {
-      "desde": "2026-11-28",
-      "hasta": "2026-12-08"
+      "desde": "2026-11-29",
+      "hasta": "2026-12-09"
     },
     "provinciasVigiladas": [
       "Albacete"
     ],
     "fuente": "BOE - sumario diario + documento HTML",
-    "totalAlertasDetectadasTerritorialmente": 12,
-    "totalVisiblesParaUsuario": 2,
-    "totalPrioritarias": 2,
+    "totalAlertasDetectadasTerritorialmente": 13,
+    "totalVisiblesParaUsuario": 3,
+    "totalPrioritarias": 3,
     "totalSecundarias": 0,
     "totalDescartadas": 10,
     "errores": [],
@@ -150,6 +150,69 @@
       "nivelesDetectados": [],
       "prioridad": 1,
       "fingerprint": "|real decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de poblacion resultantes de la re|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25894",
+      "boeId": "BOE-A-2026-25894",
+      "fechaPublicacion": "2026-12-09",
+      "titulo": "Resolución de 1 de diciembre de 2026, del Departamento de Gestión Tributaria de la Agencia Estatal de Administración Tributaria, por la que se publica la revocación de números de identificación fiscal.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25894",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25894.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25894",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/09/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261209",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25894",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatica",
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "musica"
+      ],
+      "contextosInformatica": [
+        "b10547651 llucmalast sl 06/10/2026 registro mercantil de mallorca j72554256 hospederia san pedro sc 04/10/2026 registro mercantil de madrid b84556166 informatica publicidad y medios, sl -en constitucion- 14/08/2026 registro mercantil de madrid b85558088 grupo shalom 2009 sl en constitucion 31/07/2026 registro",
+        "uerteventura b35888684 deleca promociones,construcciones y proyectos sl 08/10/2026 registro mercantil de fuerteventura b86888864 gestion y desarrollo informatico integral sl 07/08/2026 registro mercantil de madrid b10889657 sejofeva pacense, s.l. 02/10/2026 registro mercantil de badajoz b54895586 arcostec-arch"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|resolucion de 1 de diciembre de 2026, del departamento de gestion tributaria de la agencia estatal de administracion tri|informatica_tic|sin_clasificar",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     }
@@ -876,6 +939,69 @@
       "fingerprint": "|real decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de poblacion resultantes de la re|informatica_tic|sin_clasificar",
       "posibleDuplicado": false,
       "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25894",
+      "boeId": "BOE-A-2026-25894",
+      "fechaPublicacion": "2026-12-09",
+      "titulo": "Resolución de 1 de diciembre de 2026, del Departamento de Gestión Tributaria de la Agencia Estatal de Administración Tributaria, por la que se publica la revocación de números de identificación fiscal.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25894",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25894.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25894",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/09/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261209",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25894",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatica",
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "musica"
+      ],
+      "contextosInformatica": [
+        "b10547651 llucmalast sl 06/10/2026 registro mercantil de mallorca j72554256 hospederia san pedro sc 04/10/2026 registro mercantil de madrid b84556166 informatica publicidad y medios, sl -en constitucion- 14/08/2026 registro mercantil de madrid b85558088 grupo shalom 2009 sl en constitucion 31/07/2026 registro",
+        "uerteventura b35888684 deleca promociones,construcciones y proyectos sl 08/10/2026 registro mercantil de fuerteventura b86888864 gestion y desarrollo informatico integral sl 07/08/2026 registro mercantil de madrid b10889657 sejofeva pacense, s.l. 02/10/2026 registro mercantil de badajoz b54895586 arcostec-arch"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|resolucion de 1 de diciembre de 2026, del departamento de gestion tributaria de la agencia estatal de administracion tri|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
     }
   ],
   "todasLasAlertas": [
@@ -1003,6 +1129,69 @@
       "nivelesDetectados": [],
       "prioridad": 1,
       "fingerprint": "|real decreto 1089/2026, de 2 de diciembre, por el que se declaran oficiales las cifras de poblacion resultantes de la re|informatica_tic|sin_clasificar",
+      "posibleDuplicado": false,
+      "duplicadoDe": ""
+    },
+    {
+      "id": "BOE-A-2026-25894",
+      "boeId": "BOE-A-2026-25894",
+      "fechaPublicacion": "2026-12-09",
+      "titulo": "Resolución de 1 de diciembre de 2026, del Departamento de Gestión Tributaria de la Agencia Estatal de Administración Tributaria, por la que se publica la revocación de números de identificación fiscal.",
+      "departamento": "",
+      "seccion": "",
+      "epigrafe": "",
+      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25894",
+      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25894.pdf",
+      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25894",
+      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/09/",
+      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261209",
+      "fuente": "BOE",
+      "categoria": "otros",
+      "tipo": "sin_clasificar",
+      "perfiles": [],
+      "provinciasDetectadas": [
+        "Albacete"
+      ],
+      "provinciasConfirmadasDocumento": [
+        "Albacete"
+      ],
+      "entidadDetectada": "",
+      "precision": "alta",
+      "plazoInscripcion": "",
+      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25894",
+      "enlaceInscripcionTipo": "BOE / bases",
+      "motivo": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "tags": [
+        "Albacete",
+        "informatica",
+        "informatica_tic",
+        "otros",
+        "sin_clasificar"
+      ],
+      "plazasExtraidas": [],
+      "perfilReal": "informatica_tic",
+      "relevanciaUsuario": "muy_alta",
+      "prioridadUsuario": 1,
+      "descartadaParaUsuario": false,
+      "visibleParaUsuario": true,
+      "motivoRelevanciaUsuario": "Detectada plaza/perfil de informática, TIC, sistemas, redes, soporte o desarrollo.",
+      "matchesInformatica": [
+        "informatica",
+        "informatico"
+      ],
+      "matchesAdministrativo": [],
+      "matchesAuxiliarAdministrativo": [],
+      "matchesDescarte": [
+        "musica"
+      ],
+      "contextosInformatica": [
+        "b10547651 llucmalast sl 06/10/2026 registro mercantil de mallorca j72554256 hospederia san pedro sc 04/10/2026 registro mercantil de madrid b84556166 informatica publicidad y medios, sl -en constitucion- 14/08/2026 registro mercantil de madrid b85558088 grupo shalom 2009 sl en constitucion 31/07/2026 registro",
+        "uerteventura b35888684 deleca promociones,construcciones y proyectos sl 08/10/2026 registro mercantil de fuerteventura b86888864 gestion y desarrollo informatico integral sl 07/08/2026 registro mercantil de madrid b10889657 sejofeva pacense, s.l. 02/10/2026 registro mercantil de badajoz b54895586 arcostec-arch"
+      ],
+      "gruposDetectados": [],
+      "nivelesDetectados": [],
+      "prioridad": 1,
+      "fingerprint": "|resolucion de 1 de diciembre de 2026, del departamento de gestion tributaria de la agencia estatal de administracion tri|informatica_tic|sin_clasificar",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     },
