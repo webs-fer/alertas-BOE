@@ -2,20 +2,20 @@
   "metadata": {
     "generatedBy": "scripts/scan_boe.py",
     "versionFiltro": "v5-perfil-informatica-prioritario",
-    "lastRun": "2026-12-17T14:42:37+00:00",
+    "lastRun": "2026-12-18T14:12:13+00:00",
     "rangoUltimaRevision": {
-      "desde": "2026-12-07",
-      "hasta": "2026-12-17"
+      "desde": "2026-12-08",
+      "hasta": "2026-12-18"
     },
     "provinciasVigiladas": [
       "Albacete"
     ],
     "fuente": "BOE - sumario diario + documento HTML",
-    "totalAlertasDetectadasTerritorialmente": 16,
+    "totalAlertasDetectadasTerritorialmente": 15,
     "totalVisiblesParaUsuario": 1,
     "totalPrioritarias": 1,
     "totalSecundarias": 0,
-    "totalDescartadas": 15,
+    "totalDescartadas": 14,
     "errores": [],
     "configResumen": {
       "priorizar_informatica": true,
@@ -601,67 +601,6 @@
       "nivelesDetectados": [],
       "prioridad": 6,
       "fingerprint": "ayuntamiento de la roda|una plaza de monitor/a de programas de juventud, encargado/a de la gestion del plan municipal de drogas de la plantilla de personal laboral fijo, por el sistema de concurso-oposicion, en turno libre convocatoria para proveer una plaza|sin_perfil_claro|oposicion",
-      "posibleDuplicado": false,
-      "duplicadoDe": ""
-    },
-    {
-      "id": "BOE-A-2026-25665",
-      "boeId": "BOE-A-2026-25665",
-      "fechaPublicacion": "2026-12-07",
-      "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se corrigen errores en la de 16 de noviembre de 2026, por la que se convoca concurso unitario de provisión de puestos de trabajo reservados a personal funcionario de administración local con habilitación de carácter nacional para el año 2026.",
-      "departamento": "",
-      "seccion": "",
-      "epigrafe": "",
-      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25665",
-      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25665.pdf",
-      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25665",
-      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/07/",
-      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261207",
-      "fuente": "BOE",
-      "categoria": "oposiciones",
-      "tipo": "oposicion",
-      "perfiles": [],
-      "provinciasDetectadas": [
-        "Albacete"
-      ],
-      "provinciasConfirmadasDocumento": [
-        "Albacete"
-      ],
-      "entidadDetectada": "Ayuntamiento de Primera",
-      "precision": "alta",
-      "plazoInscripcion": "quince dias habiles a partir del dia siguiente de la publicacion de esta resolucion en el boletin oficial del estado para: 1) todos los puestos incluidos en la convocatoria efectuada por la resolucion de 16 de noviembre de 2026, por la que se convoca el concurso unitario de prov",
-      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25665",
-      "enlaceInscripcionTipo": "BOE / bases",
-      "motivo": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
-      "tags": [
-        "Albacete",
-        "Ayuntamiento de Primera",
-        "oposicion",
-        "oposiciones",
-        "otro_no_interesante"
-      ],
-      "plazasExtraidas": [],
-      "perfilReal": "otro_no_interesante",
-      "relevanciaUsuario": "descartar",
-      "prioridadUsuario": 9,
-      "descartadaParaUsuario": true,
-      "visibleParaUsuario": false,
-      "motivoRelevanciaUsuario": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
-      "matchesInformatica": [],
-      "matchesAdministrativo": [],
-      "matchesAuxiliarAdministrativo": [],
-      "matchesDescarte": [
-        "funcionario de administracion local con habilitacion de caracter nacional",
-        "habilitacion de caracter nacional",
-        "interventor",
-        "secretaria-intervencion",
-        "secretario-interventor"
-      ],
-      "contextosInformatica": [],
-      "gruposDetectados": [],
-      "nivelesDetectados": [],
-      "prioridad": 9,
-      "fingerprint": "ayuntamiento de primera|resolucion de 4 de diciembre de 2026, de la direccion general de la funcion publica, por la que se corrigen errores en l|otro_no_interesante|oposicion",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     },
@@ -1607,67 +1546,6 @@
       "nivelesDetectados": [],
       "prioridad": 6,
       "fingerprint": "ayuntamiento de la roda|una plaza de monitor/a de programas de juventud, encargado/a de la gestion del plan municipal de drogas de la plantilla de personal laboral fijo, por el sistema de concurso-oposicion, en turno libre convocatoria para proveer una plaza|sin_perfil_claro|oposicion",
-      "posibleDuplicado": false,
-      "duplicadoDe": ""
-    },
-    {
-      "id": "BOE-A-2026-25665",
-      "boeId": "BOE-A-2026-25665",
-      "fechaPublicacion": "2026-12-07",
-      "titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se corrigen errores en la de 16 de noviembre de 2026, por la que se convoca concurso unitario de provisión de puestos de trabajo reservados a personal funcionario de administración local con habilitación de carácter nacional para el año 2026.",
-      "departamento": "",
-      "seccion": "",
-      "epigrafe": "",
-      "enlaceBoeHtml": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25665",
-      "enlacePdf": "https://www.boe.es/boe/dias/2026/12/07/pdfs/BOE-A-2026-25665.pdf",
-      "enlaceXml": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25665",
-      "enlaceSumario": "https://www.boe.es/boe/dias/2026/12/07/",
-      "enlaceApi": "https://www.boe.es/datosabiertos/api/boe/sumario/20261207",
-      "fuente": "BOE",
-      "categoria": "oposiciones",
-      "tipo": "oposicion",
-      "perfiles": [],
-      "provinciasDetectadas": [
-        "Albacete"
-      ],
-      "provinciasConfirmadasDocumento": [
-        "Albacete"
-      ],
-      "entidadDetectada": "Ayuntamiento de Primera",
-      "precision": "alta",
-      "plazoInscripcion": "quince dias habiles a partir del dia siguiente de la publicacion de esta resolucion en el boletin oficial del estado para: 1) todos los puestos incluidos en la convocatoria efectuada por la resolucion de 16 de noviembre de 2026, por la que se convoca el concurso unitario de prov",
-      "enlaceInscripcion": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25665",
-      "enlaceInscripcionTipo": "BOE / bases",
-      "motivo": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
-      "tags": [
-        "Albacete",
-        "Ayuntamiento de Primera",
-        "oposicion",
-        "oposiciones",
-        "otro_no_interesante"
-      ],
-      "plazasExtraidas": [],
-      "perfilReal": "otro_no_interesante",
-      "relevanciaUsuario": "descartar",
-      "prioridadUsuario": 9,
-      "descartadaParaUsuario": true,
-      "visibleParaUsuario": false,
-      "motivoRelevanciaUsuario": "Perfil no relacionado con informática/TIC, TAI, Administrativo C1 ni movilidad útil para el usuario.",
-      "matchesInformatica": [],
-      "matchesAdministrativo": [],
-      "matchesAuxiliarAdministrativo": [],
-      "matchesDescarte": [
-        "funcionario de administracion local con habilitacion de caracter nacional",
-        "habilitacion de caracter nacional",
-        "interventor",
-        "secretaria-intervencion",
-        "secretario-interventor"
-      ],
-      "contextosInformatica": [],
-      "gruposDetectados": [],
-      "nivelesDetectados": [],
-      "prioridad": 9,
-      "fingerprint": "ayuntamiento de primera|resolucion de 4 de diciembre de 2026, de la direccion general de la funcion publica, por la que se corrigen errores en l|otro_no_interesante|oposicion",
       "posibleDuplicado": false,
       "duplicadoDe": ""
     },
