@@ -2,10 +2,10 @@
   "metadata": {
     "generatedBy": "scripts/scan_boe.py",
     "versionFiltro": "v5-perfil-informatica-prioritario",
-    "lastRun": "2026-12-22T15:10:47+00:00",
+    "lastRun": "2026-12-23T15:03:27+00:00",
     "rangoUltimaRevision": {
-      "desde": "2026-12-12",
-      "hasta": "2026-12-22"
+      "desde": "2026-12-13",
+      "hasta": "2026-12-23"
     },
     "provinciasVigiladas": [
       "Albacete"
